@@ -153,12 +153,24 @@
   .footer .footer-inner>a:not(.brand){display:flex;align-items:center;width:100%;min-height:44px;padding:10px 0;}
   .footer .footer-inner>span:last-child{border-top:1px solid #11111122;margin-top:8px;padding-top:18px;color:#666;font-size:12px;}
 }
+
+/* Sticky site navigation */
+.site-header{position:sticky;top:0;z-index:12;background:#fff;box-shadow:0 5px 18px rgba(0,0,0,.10);}
+.site-header .nav{position:static;}
+html{scroll-padding-top:108px;}
+.skip:focus{z-index:19;top:96px;}
+@media(max-width:760px){
+  html{scroll-padding-top:91px;}
+  .site-header .nav-links.open{top:100%;left:0;right:0;gap:0;align-items:stretch;padding:8px 24px 18px;border:0;border-radius:0;box-shadow:0 10px 16px #00000014;max-height:calc(100dvh - 75px);overflow-y:auto;}
+  .site-header .nav-links a{padding:13px 0;border-bottom:1px solid #eee;border-radius:0;}
+  .skip:focus{top:79px;}
+}
 </style>
 </head>
-<body>
+<body id="top">
 <svg style="position:absolute;width:0;height:0;overflow:hidden" aria-hidden="true"><symbol id="mark" viewBox="0 0 400 400"><path d="M84 165C116 164 143 190 143 222C143 254 116 280 84 280C52 280 26 255 26 222C26 190 52 165 84 165ZM84 187C104 187 120 202 120 222C120 242 104 258 84 258C64 258 48 242 48 222C48 202 64 187 84 187Z" fill-rule="evenodd"/><path d="M283 19C260 11 232 13 207 31C182 49 165 78 155 119L108 140L115 159L152 143C151 187 158 224 173 262L194 256C181 213 173 170 175 133L230 108L224 89L181 108C190 72 210 48 235 39C263 29 287 39 302 71L322 62C314 42 302 26 283 19Z"/><path d="M297 95C341 95 375 129 375 173C375 216 341 251 297 251C253 251 218 217 218 173C218 129 253 95 297 95ZM297 118C328 118 353 142 353 173C353 203 328 228 297 228C266 228 241 203 241 173C241 142 266 118 297 118Z" fill-rule="evenodd"/><path d="M375 253L42 300C66 361 122 391 178 396C241 401 288 382 324 352C353 326 369 290 375 253ZM342 281L79 318C112 357 157 374 199 373C264 375 320 337 342 281Z" fill-rule="evenodd"/></symbol></svg>
 <a class="skip" href="#main">Skip to content</a>
-<header class="wrap nav" id="top"><a class="brand" href="#top" aria-label="Doforia home"><svg aria-hidden="true"><use href="#mark"/></svg>Doforia</a><nav class="nav-links" id="navigation" aria-label="Main navigation"><a href="#play">Play with Doforia</a><a href="#system">The system</a><a href="#platforms">P2P</a><a href="#roadmap">What’s next</a><a href="#pricing">Pricing</a></nav><a class="pill light" href="#download">Try it free</a><button class="menu" aria-expanded="false" aria-controls="navigation">Menu</button></header>
+<header class="site-header"><div class="wrap nav"><a class="brand" href="#top" aria-label="Doforia home"><svg aria-hidden="true"><use href="#mark"/></svg>Doforia</a><nav class="nav-links" id="navigation" aria-label="Main navigation"><a href="#play">Play with Doforia</a><a href="#system">The system</a><a href="#platforms">P2P</a><a href="#roadmap">What’s next</a><a href="#pricing">Pricing</a></nav><a class="pill light" href="#download">Try it free</a><button class="menu" aria-expanded="false" aria-controls="navigation">Menu</button></div></header>
 <main id="main">
 <section class="hero wrap" aria-labelledby="hero-title"><div class="hero-top"><span class="eyebrow">Your personal self-upgrade system</span><span class="availability"><i class="status-dot"></i>Plus Demo 1.0.14 · Windows</span></div><h1 id="hero-title">Big plans.<br>Small actions.<br><span class="accent ink-highlight">Real momentum.</span> <span class="growth-spark" aria-hidden="true">✦</span></h1><div class="hero-line"><p>Your Actions, habits, and focus. Connected in one workspace.<br>Built around the person you’re becoming.</p><a class="pill lime" href="#play">Find your momentum</a><a class="pill lime mobile-demo-cta" href="#download">Get the Demo</a></div>
 <div class="stage" id="play"><div class="stage-top"><span class="stage-label">YOUR WORKSPACE. YOUR WAY.</span><span>Doforia Plus 1.0.14 · browser prototype</span></div>
